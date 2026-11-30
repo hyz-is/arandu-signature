@@ -27,7 +27,7 @@ func TestTheLineIsTheFamilySignature(t *testing.T) {
 	html := string(signature.Kyse(signature.Props{Enabled: true, Class: "footer-credit"}))
 	for _, want := range []string{
 		`<span>Desenvolvido por</span>`,
-		`<span>com</span>`,
+		`<span>em</span>`,
 		`dir="ltr"`,
 		`href="https://hyz.is" aria-label="HYZIS"`,
 		`href="https://arandu.io" aria-label="Arandu"`,

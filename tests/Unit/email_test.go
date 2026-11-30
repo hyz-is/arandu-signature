@@ -60,7 +60,7 @@ func TestTheEmailLineIsTheFamilySignatureInATable(t *testing.T) {
 		`data-arandu-signature-mail`,
 		`lang="pt-BR"`,
 		`>Desenvolvido por</td>`,
-		`>com</td>`,
+		`>em</td>`,
 		`href="https://hyz.is" title="HYZIS"`,
 		`href="https://arandu.io" title="Arandu"`,
 		`alt="HYZIS"`,
