@@ -1,7 +1,7 @@
 # Arandu Signature
 
 The line HYZIS signs the products it develops with, under the brand
-partnership: **"Desenvolvido por [HYZIS] com [Arandu]"**, each mark a link to its
+partnership: **"Desenvolvido por [HYZIS] em [Arandu]"**, each mark a link to its
 site (https://hyz.is, https://arandu.io), drawn in the ink of the screen around
 it. One module for both halves of an [Arandu](https://arandu.io) product:
 
@@ -71,7 +71,7 @@ The sentence comes in ten languages, each with its own word order:
 | `fr` | Développé par HYZIS avec Arandu |
 | `en` | Built by HYZIS with Arandu |
 | `es` | Desarrollado por HYZIS con Arandu |
-| `pt-BR` | Desenvolvido por HYZIS com Arandu |
+| `pt-BR` | Desenvolvido por HYZIS em Arandu |
 | `de` | Entwickelt von HYZIS mit Arandu |
 | `it` | Sviluppato da HYZIS con Arandu |
 | `ar` | تم التطوير بواسطة HYZIS باستخدام Arandu (drawn right to left) |

@@ -1,5 +1,5 @@
 // Package native is the signature for an Ayra app: the line "Desenvolvido por
-// [HYZIS] com [Arandu]" with each mark a link to its site, and the About screen
+// [HYZIS] em [Arandu]" with each mark a link to its site, and the About screen
 // it belongs on.
 //
 // It stands apart from the web half so that a web-only project links no native
@@ -64,7 +64,7 @@ type Options struct {
 	// language the line has no words for is English.
 	Lang string
 	// English reads "Built by … with …" when Lang is empty. Zero reads
-	// "Desenvolvido por … com …".
+	// "Desenvolvido por … em …".
 	English bool
 	// HyzisURL and AranduURL override where the marks link to. Empty is the
 	// default address of each.

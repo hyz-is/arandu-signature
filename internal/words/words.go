@@ -40,7 +40,7 @@ var table = []Phrase{
 	{Tag: "fr", HTMLLang: "fr", Before: "Développé par", Between: "avec", Version: "Version"},
 	{Tag: English, HTMLLang: "en", Before: "Built by", Between: "with", Version: "Version"},
 	{Tag: "es", HTMLLang: "es", Before: "Desarrollado por", Between: "con", Version: "Versión"},
-	{Tag: PortugueseBR, HTMLLang: "pt-BR", Before: "Desenvolvido por", Between: "com", Version: "Versão"},
+	{Tag: PortugueseBR, HTMLLang: "pt-BR", Before: "Desenvolvido por", Between: "em", Version: "Versão"},
 	{Tag: "de", HTMLLang: "de", Before: "Entwickelt von", Between: "mit", Version: "Version"},
 	{Tag: "it", HTMLLang: "it", Before: "Sviluppato da", Between: "con", Version: "Versione"},
 	{Tag: "ar", HTMLLang: "ar", Before: "تم التطوير بواسطة", Between: "باستخدام", Version: "الإصدار", RTL: true},

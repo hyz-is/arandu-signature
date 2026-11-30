@@ -16,7 +16,7 @@ const (
 // The languages the words of the line come in. Each is the tag of a language
 // the line is written in; [Language] maps any page's tag to one of them.
 const (
-	// PortugueseBR reads "Desenvolvido por … com …", and is the default.
+	// PortugueseBR reads "Desenvolvido por … em …", and is the default.
 	PortugueseBR = words.PortugueseBR
 	// English reads "Built by … with …", and is where an unknown language falls.
 	English = words.English

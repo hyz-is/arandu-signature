@@ -10,6 +10,14 @@ a release is corrected by another release and never by moving a tag.
 
 ## [Unreleased]
 
+## [0.6.1] - Unreleased
+
+### Fixed
+
+- Portuguese reads "Desenvolvido por … em …" again, as every product of the
+  family and every hand-written line say; 0.6.0 had changed the second word to
+  "com" (owner's decision, 30/11/2026). The other nine languages are unchanged.
+
 ## [0.6.0] - 2026-11-21
 
 ### Added

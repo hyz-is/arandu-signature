@@ -157,12 +157,12 @@ func TestTheNativeLineReadsTheLanguageOfTheScreen(t *testing.T) {
 		before, between string
 		rtl             bool
 	}{
-		{Options{}, "Desenvolvido por", "com", false},
+		{Options{}, "Desenvolvido por", "em", false},
 		{Options{English: true}, "Built by", "with", false},
 		{Options{Lang: "fr-CA"}, "Développé par", "avec", false},
 		{Options{Lang: "ar-EG"}, "تم التطوير بواسطة", "باستخدام", true},
 		{Options{Lang: "ko"}, "Built by", "with", false},
-		{Options{Lang: "pt", English: true}, "Desenvolvido por", "com", false},
+		{Options{Lang: "pt", English: true}, "Desenvolvido por", "em", false},
 	} {
 		p := tc.options.phrase()
 		if p.Before != tc.before || p.Between != tc.between || p.RTL != tc.rtl {

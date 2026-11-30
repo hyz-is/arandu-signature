@@ -8,7 +8,8 @@ Nothing that compiled stops compiling. `signature.English` and
 `signature.PortugueseBR` still work, and `Words(lang)` still answers two
 strings. Three things read differently:
 
-- Portuguese is "Desenvolvido por … com …"; it was "… em …". A test that
+- 0.6.1: Portuguese is "Desenvolvido por … em …" again (0.6.0 said "com").
+- 0.6.0: Portuguese was "Desenvolvido por … com …"; it was "… em …". A test that
   asserts the old word has to change.
 - `Lang` accepts any tag. Pass the page's own (`Lang: pageLang`) instead of a
   constant chosen at boot; an unknown language draws English. `New` used to

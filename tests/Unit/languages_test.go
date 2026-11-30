@@ -15,7 +15,7 @@ var languages = []struct {
 	{signature.French, "fr", "Développé par", "avec", "", "ltr"},
 	{signature.English, "en", "Built by", "with", "", "ltr"},
 	{signature.Spanish, "es", "Desarrollado por", "con", "", "ltr"},
-	{signature.PortugueseBR, "pt-BR", "Desenvolvido por", "com", "", "ltr"},
+	{signature.PortugueseBR, "pt-BR", "Desenvolvido por", "em", "", "ltr"},
 	{signature.German, "de", "Entwickelt von", "mit", "", "ltr"},
 	{signature.Italian, "it", "Sviluppato da", "con", "", "ltr"},
 	{signature.Arabic, "ar", "تم التطوير بواسطة", "باستخدام", "", "rtl"},

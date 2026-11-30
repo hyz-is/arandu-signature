@@ -132,7 +132,7 @@ func emailOrigin(origin string) (string, bool) {
 //
 //	{!! signature.Email(signature.EmailProps{Enabled: true, Origin: "https://example.com"}) !!}
 //
-// It is a table: "Desenvolvido por", the HYZIS mark, "com" and the Arandu mark
+// It is a table: "Desenvolvido por", the HYZIS mark, "em" and the Arandu mark
 // in one row (a language with a closing word, Japanese or Chinese, adds a
 // last cell for it), each mark a link with its name as alternative text, drawn at a
 // fixed size from a PNG served by the site. A letter's own stylesheet adds the
