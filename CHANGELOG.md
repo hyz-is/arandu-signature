@@ -10,7 +10,7 @@ a release is corrected by another release and never by moving a tag.
 
 ## [Unreleased]
 
-## [0.6.1] - Unreleased
+## [0.6.1] - 2026-11-30
 
 ### Fixed
 
