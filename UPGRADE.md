@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## v0.6.2
+
+Nothing that compiled stops compiling. The stylesheet of the line floors its font
+size at 11 px instead of 12 px: a page that gave the line a parent smaller than
+12 px now gets that size, and no longer needs a rule of its own to get it.
+Nothing else changes.
+
 ## v0.6.1
 
 Nothing that compiled stops compiling. Portuguese reads "Desenvolvido por …

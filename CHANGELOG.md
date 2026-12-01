@@ -10,6 +10,16 @@ a release is corrected by another release and never by moving a tag.
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-12-01
+
+### Changed
+
+- The line may be set at 11 px. The floor of its font size was 12 px, so a
+  footer that follows the family's small-screen type (12.5 px, and 11 px under
+  360 px) could not get below 12 px without an `!important` of its own. The floor
+  is 11 px now; the line still takes the size of its parent when that is larger,
+  and a page that sets nothing gets the same 12 px or more as before.
+
 ## [0.6.1] - 2026-11-30
 
 ### Fixed

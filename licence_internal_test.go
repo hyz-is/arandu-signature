@@ -183,7 +183,7 @@ func TestTheStylesheetResistsHidingRules(t *testing.T) {
 	for _, rule := range []string{
 		"display: inline-flex !important", "visibility: visible !important", "opacity: 1 !important",
 		"position: static !important", "clip-path: none !important", "transform: none !important",
-		"filter: none !important", "font-size: max(12px, 1em) !important", "p.arandu-signature[data-arandu-signature]",
+		"filter: none !important", "font-size: max(11px, 1em) !important", "p.arandu-signature[data-arandu-signature]",
 	} {
 		if !strings.Contains(css, rule) {
 			t.Errorf("the stylesheet lacks %q", rule)
